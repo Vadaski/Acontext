@@ -205,3 +205,13 @@ go.work
 
 # End of https://www.toptal.com/developers/gitignore/api/go
 
+
+# ==== God System (Stealth Mode) ====
+# 神系统文件 - 不提交到 git
+.cursorrules
+.god/
+god-core/
+context.md
+*.chatmode.md
+*-sidecar/
+# ==== End God System ====
